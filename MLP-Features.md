@@ -34,5 +34,5 @@
 
 
 Constraints:
-i18n
-Felder ohne Berechtigung werden deaktiviert mit "no permissions"
+- i18n
+- Felder ohne Berechtigung werden deaktiviert mit "no permissions"
