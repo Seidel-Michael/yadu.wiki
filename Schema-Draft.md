@@ -6,7 +6,7 @@
     "active": true,
     "fields": [
         {
-            "primarykey": true
+            "primarykey": true,
             "name": "Mitgliedsnummer",
             "id": "mitgliedsnummer",
             "type": "string",
@@ -106,7 +106,7 @@
             "disabled": { 
                 "type": "ifnotvalue",
                 "field": "zahlart",
-                "value"" "SEPA"
+                "value": "SEPA"
             }
         },
         {
@@ -136,7 +136,7 @@
                                 }
                                 {
                                     "type": "fields",
-                                    "direction"": "vertical",
+                                    "direction": "vertical",
                                     "content": ["adresse"]
                                 }
                             ]
